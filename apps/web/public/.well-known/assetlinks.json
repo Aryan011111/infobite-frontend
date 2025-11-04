@@ -1,0 +1,10 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.example.infobite_native",
+    "sha256_cert_fingerprints": [
+      "24:D9:97:0B:FA:3E:98:3E:FF:1D:D6:F8:74:CF:F9:A1:C6:79:DE:E1:81:3A:16:62:83:74:F8:78:74:16:02:79"
+    ]
+  }
+}]
